@@ -1,0 +1,12 @@
+e5_b f0 5f 68 7a 613f mod=0 rm=1 int=613f/01 ref=613f/01 narrow=613f/01 zone=613f/01 base=613e/01 rs=3 trial=613e/01 lost=60 pre=0:613e:3 dbg=0
+biased max/middle/min = 194 154 149, significands = bf 60 70 (hex)
+first gap=40 shift=19 keep=0 tail=60 sticky=1 sub=0 cin=0 sum=5f800
+second gap=46 shift=23 keep=0 tail=70 sticky=1 sub=1 cin=0 padded=2fc000 sum=2fbfff
+final mantissa incl guard=17d magnitude=613e guard=1 sticky=1
+e5_b f0 5f 68 7a 613f mod=0 rm=0 int=613f/01 ref=613f/01 narrow=613f/01 zone=613f/01 base=613f/01 rs=3 trial=613f/01 lost=60 pre=0:613e:3 dbg=0
+e5_b f0 5f 68 7a 613f mod=0 rm=2 int=613f/01 ref=613f/01 narrow=613f/01 zone=613f/01 base=613e/01 rs=3 trial=613e/01 lost=60 pre=0:613e:3 dbg=0
+e5_b f0 5f 68 7a 613f mod=0 rm=3 int=6140/01 ref=6140/01 narrow=6140/01 zone=6140/01 base=613f/01 rs=3 trial=613f/01 lost=60 pre=0:613e:3 dbg=0
+e5_b f0 5f 68 7a 613f mod=0 rm=4 int=613f/01 ref=613f/01 narrow=613f/01 zone=613f/01 base=613f/01 rs=3 trial=613f/01 lost=60 pre=0:613e:3 dbg=0
+e5_b f0 5f 68 7a 613f mod=0 rm=5 int=613f/01 ref=613f/01 narrow=613f/01 zone=613f/01 base=613f/01 rs=3 trial=613f/01 lost=60 pre=0:613e:3 dbg=0
+e5_b 70 5f 68 7a 613f mod=0 rm=1 int=613f/01 ref=613f/01 narrow=613f/01 zone=613f/01 base=613f/01 rs=1 trial=613f/01 lost=60 pre=0:613f:1 dbg=0
+e5_b f0 5f 68 7a 513f mod=0 rm=1 int=513f/01 ref=513f/01 narrow=513f/01 zone=513f/01 base=513f/01 rs=1 trial=513f/01 lost=0 pre=0:513f:1 dbg=0

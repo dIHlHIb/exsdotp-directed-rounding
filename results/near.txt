@@ -1,0 +1,8 @@
+first normal e5_h f5 1 1 1 7ff mod=0 want=b500/1 base=b4ff/1
+e5_h near 786432 1486 734 752 0 0 0 0 734 0 0 PASS
+first normal e5_b 81 d8 1 9d b67a mod=0 want=3b00/1 base=3aff/1
+e5_b near 786432 32600 108 108 32384 0 0 0 108 0 0 PASS
+first normal e4_b 81 70 1 1 3abf mod=0 want=be7f/1 base=be7e/1
+e4_b near 786432 160 2 14 0 0 0 0 2 0 88 PASS
+first normal b_s 1 23e2 8002 52b1 84800004 mod=0 want=90b10001/1 base=90b10000/1
+b_s near 786432 70944 5776 5776 59392 0 0 0 5776 0 0 PASS

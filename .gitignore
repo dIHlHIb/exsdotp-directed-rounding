@@ -1,0 +1,4 @@
+.build/
+src/
+nangate.lib
+__pycache__/
