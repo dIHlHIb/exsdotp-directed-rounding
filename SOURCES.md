@@ -7,6 +7,8 @@ The study, models, wrappers, experiment scripts, vectors, RTL candidates and pro
 
 **Modified upstream excerpts.** The `EDITS` in [tests/prepare.py](tests/prepare.py) contain modified portions of [fpnew_sdotp_multi.sv](https://github.com/pulp-platform/cvfpu/blob/35cb37e0c604b46bf6b62c0c91b05a60ed7c9cd3/src/fpnew_sdotp_multi.sv), copyright 2019–2021 ETH Zurich and University of Bologna, SHL-0.51. Changes affect subnormal handling, ordering, sign, shift range and bypass. Keep the license, copyright and modification notices. The full upstream files are excluded.
 
+**Translated upstream excerpt.** [lean/Original.lean](lean/Original.lean) restates by hand, in Lean, one path of fpnew_sdotp_multi.sv and [fpnew_rounding.sv](https://github.com/pulp-platform/cvfpu/blob/35cb37e0c604b46bf6b62c0c91b05a60ed7c9cd3/src/fpnew_rounding.sv) at the same commit, copyright ETH Zurich and University of Bologna, SHL-0.51. Changes: only the scalar E5M2 → BF16 path of the two counterexamples is kept, control and pipeline logic are dropped, and inputs outside that path are rejected.
+
 ### Inputs fetched or supplied by the reader
 
 All four files below carry **SHL-0.51** headers. They come from [PULP CVFPU at 35cb37e, 6 November 2026](https://github.com/pulp-platform/cvfpu/commit/35cb37e0c604b46bf6b62c0c91b05a60ed7c9cd3). [The preparation script](tests/prepare.py) verifies SHA-256 before use. The local experimental edits there target only this snapshot. The generated derivative retains its upstream header and adds a change notice. Do not distribute the build or source cache with this study.

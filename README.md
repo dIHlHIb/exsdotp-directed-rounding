@@ -19,6 +19,29 @@ Use [35cb37e](https://github.com/pulp-platform/cvfpu/commit/35cb37e), E5M2 → B
 
 The products sum to +96,993,280, well below one BF16 step here (2⁶⁰). RTZ should keep e. [Both shifts](results/trace.txt) discard a whole product. Subtraction borrows even though the earlier discarded positive term outweighs the negative one. Both results raise inexact.
 
+### Check the original counterexamples in Lean
+
+Run `lean -j1 lean/Original.lean` with plain Lean 4.19.0.
+[Original.Claim](lean/Original.lean) pairs exact BF16 rounding intervals
+with the original unit's results on two E5M2 → BF16 inputs. It checks
+the positive correction, accumulator decrease, both discarded bytes,
+borrow and output words with NX. RTZ, RDN and RUP use the tuple above.
+For ROD only the accumulator changes to `613e`. The correct odd
+neighbour is `613f` and the original path gives `613d`.
+
+This AI-made proof has had no human review. It uses a guarded manual
+translation of the normal positive-result path in
+[fpnew_sdotp_multi.sv](https://github.com/pulp-platform/cvfpu/blob/35cb37e0c604b46bf6b62c0c91b05a60ed7c9cd3/src/fpnew_sdotp_multi.sv)
+and [fpnew_rounding.sv](https://github.com/pulp-platform/cvfpu/blob/35cb37e0c604b46bf6b62c0c91b05a60ed7c9cd3/src/fpnew_rounding.sv).
+The guards select exponent order Z,Y,X, addition then subtraction,
+positive carry resolution, two leading zeros and the normal packing
+branch. Lean computes the guards and datapath from the operand words.
+The correspondence of these equations to the pinned SystemVerilog,
+including boxing, control and pipeline wiring, remains by hand. The
+[trace](results/trace.txt) and, for the ROD input, line 13 of the
+[printed examples](results/examples.txt) are independent replay evidence.
+The sample rates remain empirical.
+
 ### Run and interpret
 
 - `./run` rebuilds and checks six pairs. `./run trace` prints this example, `./run normal e5_b` reproduces its rates and `./run exact` needs only Python.
